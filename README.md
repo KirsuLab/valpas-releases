@@ -21,7 +21,7 @@ agent's own hooks.
 
 **Lid closed, no external display.** Since 1.4 the direct download has it built in: *Keep running with the
 lid closed* works free for seven days from the first hold. After that a [Valpas Pro key](https://ko-fi.com/s/47c9ad8372)
-($19.99 once, up to three Macs) keeps it, pasted into the Lid Closed tab. The Mac App Store build has no lid-closed
+($19.99 once, up to three Macs) keeps it, pasted into the Lid tab. The Mac App Store build has no lid-closed
 mode, because its sandbox does not allow the helper. Details: [kirsulab.com/macos/valpas#pro](https://kirsulab.com/macos/valpas#pro).
 
 More about the app: [kirsulab.com/macos/valpas](https://kirsulab.com/macos/valpas), and the guide
